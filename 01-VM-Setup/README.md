@@ -16,7 +16,7 @@ The purpose was to establish a working virtual environment for hands-on Tier 1 H
 | Host Storage | 512 GB SSD |
 | Virtualization Software | Oracle VirtualBox |
 | Guest Operating System | Windows 11 Pro |
-| VM Name | Windows 11 Help Desk Lab |
+| VM Name |WIN11HELPDESK|
 
 ## Setup Activities
 
