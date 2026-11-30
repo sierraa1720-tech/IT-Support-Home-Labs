@@ -2,9 +2,9 @@
 
 ## Overview
 
-This section documents the creation, configuration, and installation of a Windows 11 Pro virtual machine using Oracle VirtualBox.
+This section documents the setup and preparation of a Windows 11 Pro virtual machine using Oracle VirtualBox.
 
-The screenshots provide visual evidence of the virtualization setup process, hardware configuration, operating system installation, and troubleshooting steps performed while preparing the Windows 11 Help Desk lab environment.
+The purpose was to establish a working virtual environment for hands-on Tier 1 Help Desk troubleshooting and Windows administration exercises.
 
 ## Lab Environment
 
@@ -18,29 +18,48 @@ The screenshots provide visual evidence of the virtualization setup process, har
 | Guest Operating System | Windows 11 Pro |
 | VM Name | WIN11_HELPDESK |
 
-## Setup Activities Documented
+## Setup Activities
 
-- Virtual machine creation and configuration
-- Windows 11 ISO selection
-- Virtual processor and memory allocation
-- Virtual disk configuration
-- UEFI Boot Manager troubleshooting
+- Created and configured a Windows 11 virtual machine.
+- Selected the Windows 11 installation ISO.
+- Configured virtual hardware resources.
+- Installed Windows 11 Pro.
+- Installed and verified VirtualBox Guest Additions.
+- Checked Windows Update.
+- Created a clean baseline snapshot.
+- Investigated UEFI boot configuration issues.
+
+## Troubleshooting Experience
+
+During virtual machine setup, I encountered boot-related issues involving the UEFI Boot Manager and a CD-ROM boot warning.
+
+I worked through the boot configuration and installation process to establish a functioning Windows 11 environment.
+
+The virtual machine was subsequently configured and prepared for performance diagnostics.
+
+## Screenshot Evidence
+
+The following screenshots document the setup process:
+
+1. [Windows System Specifications](01-windows-system-specifications.png)
+2. [Guest Additions Installation](02-guest-additions-installation.png)
+3. [Guest Additions Completed](03-guest-additions-completed.png)
+4. [Guest Additions Verification](04-guest-additions-verification.png)
+5. [Windows Update Verification](05-windows-update-verification.png)
+6. [Clean Baseline Snapshot](06-clean-baseline-snapshot.png)
+7. [UEFI CD-ROM Boot Warning](07-uefi-cdrom-boot-warning.png)
+
+## Skills Demonstrated
+
+- Virtual machine configuration
 - Windows 11 Pro installation
-- Initial Windows configuration
-- Virtual machine startup and verification
-
-## Troubleshooting Documentation
-
-During setup, the virtual machine experienced a black screen and UEFI Boot Manager loading issues.
-
-These issues were investigated and resolved through VM configuration adjustments and boot troubleshooting.
-
-The installation process and troubleshooting steps are documented in the accompanying screenshots.
-
-## Evidence
-
-The screenshots in this folder document the Windows 11 virtual machine setup process from initial configuration through operating system installation.
+- VirtualBox administration
+- UEFI boot troubleshooting
+- Guest Additions installation
+- Windows Update verification
+- Virtual machine preparation
+- Technical documentation
 
 ---
 
-*This setup was completed as part of an independent Tier 1 IT Support home lab.*
+*This virtual environment was prepared for independent IT Support home lab exercises.*
