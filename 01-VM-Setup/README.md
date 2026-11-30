@@ -55,7 +55,7 @@ The virtual machine displayed a black screen during startup.
 **Configuration command used:**
 
 ```powershell
-& "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" setextradata "Windows 11 Help Desk Lab" "VBoxInternal/EM/ExitOptimizationEnabled" 0
+& "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" setextradata "WIN11HELPDESK" "VBoxInternal/EM/ExitOptimizationEnabled" 0
 ```
 
 This adjustment was used during troubleshooting to address the startup display issue.
