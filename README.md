@@ -16,14 +16,17 @@ These projects demonstrate practical experience with:
 - Virtualization using Oracle VirtualBox
 - Technical documentation and ticket resolution
 
+
 ## Home Lab Projects
 
 | Lab | Project | Status |
 |---|---|---|
-| 01 | Windows Performance Diagnostics & Optimization | Completed |
+| Setup | [Windows 11 Virtual Machine Setup](01-VM-Setup/README.md) | Completed |
+| 01 | [Windows Performance Diagnostics & Optimization](Lab-01-Windows-Performance/README.md) | Completed |
 | 02 | Windows User Account Management | Planned |
 | 03 | Network Troubleshooting | Planned |
 | 04 | Printer Troubleshooting | Planned |
+
 
 ## Technical Environment
 
