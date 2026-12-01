@@ -1,0 +1,1 @@
+Hands-on Windows 11 printer troubleshooting lab covering printer installation, printer configuration, default printer settings, print queue management, driver troubleshooting, and common printing issues in a simulated IT support environment.
