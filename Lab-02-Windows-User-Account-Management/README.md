@@ -118,6 +118,10 @@ HR.TestUser reported being unable to access their workstation due to a forgotten
 - Signed out of the administrator account.
 - Signed in using HR.TestUser and the new password.
 - Confirmed successful access to the Windows desktop.
+  
+## Password Reset
+
+Initiated through Computer Management. The dialog closed without displaying a separate confirmation message. Successful subsequent sign-in verified that the account could authenticate.
 
 ### Outcome
 
