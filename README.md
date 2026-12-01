@@ -21,11 +21,10 @@ These projects demonstrate practical experience with:
 
 | Lab | Project | Status |
 |---|---|---|
-| Setup | [Windows 11 Virtual Machine Setup](01-VM-Setup/README.md) | Completed |
 | 01 | [Windows Performance Diagnostics & Optimization](Lab-01-Windows-Performance/README.md) | Completed |
-| 02 | Windows User Account Management | Planned |
-| 03 | Network Troubleshooting | Planned |
-| 04 | Printer Troubleshooting | Planned |
+| 02 | [Windows User Account Management](Lab-02-Windows-User-Account-Management/README.md) | Completed |
+| 03 | [Network Troubleshooting](Lab-03-Network-Troubleshooting/README.md) | Planned |
+| 04 | [Printer Troubleshooting](Lab-04-Printer-Troubleshooting/README.md) | Planned |
 
 
 ## Technical Environment
