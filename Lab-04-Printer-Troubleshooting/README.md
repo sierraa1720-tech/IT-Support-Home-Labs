@@ -321,9 +321,26 @@ The following structured troubleshooting methodology was applied:
 
 ## 16. Screenshot Evidence
 
-Screenshot evidence was captured throughout the lab to document initial configurations, diagnostic procedures, simulated service failure, corrective actions, and successful recovery.
+### Initial Configuration and Diagnostics
 
-Individual screenshot links will be added following the evidence upload.
+- [01 - Pre-Lab Printer Troubleshooting Snapshot](01-pre-lab-printer-troubleshooting-snapshot.png)
+- [02 - Microsoft Print to PDF Status](02-microsoft-print-to-pdf-status-idle.png)
+- [03 - Initial Printer Queue Status](03-initial-printer-queue-status.png)
+- [04 - Successful Microsoft Print to PDF Test](04-successful-microsoft-print-to-pdf-test.png)
+- [05 - Print Spooler Service Baseline](05-print-spooler-service-baseline.png)
+
+### Simulated Failure and Recovery
+
+- [06 - Print Spooler Service Stopped](06-print-spooler-service-stopped.png)
+- [07 - Printing Attempt with Spooler Stopped](07-printing-attempt-with-spooler-stopped.png)
+- [08 - Print Spooler Service Restarted](08-print-spooler-service-restarted.png)
+- [09 - Successful Printing After Spooler Restart](09-successful-printing-after-spooler-restart.png)
+- [10 - Printer Queue After Spooler Recovery](10-printer-queue-after-spooler-recovery.png)
+
+### Printer Device and Driver Inspection
+
+- [11 - Device Manager Printer Inspection](11-device-manager-printer-driver.png)
+- [11 - Installed Printer Drivers](11-installed-printer-drivers.png)
 
 ## 17. Help Desk Ticket Resolution
 
