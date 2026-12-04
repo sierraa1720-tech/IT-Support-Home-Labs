@@ -411,23 +411,51 @@ The following structured troubleshooting methodology was applied throughout the 
 - Help Desk incident documentation.
 - Structured technical troubleshooting.
 
+
 ## 12. Screenshot Evidence
 
-Screenshot evidence was captured throughout the lab to document network configurations, diagnostic commands, simulated faults, corrective actions, and connectivity verification.
+### Initial Network Diagnostics
 
-Individual screenshot links will be added following the evidence upload.
+- [01 — VirtualBox Network Adapter Configuration](01-virtualbox-network-adapter-configuration.png)
+- [02 — Initial IP Configuration](02-initial-ip-configuration.png)
+- [03 — Default Gateway Connectivity Test](03-default-gateway-connectivity-test.png)
+- [04 — External IP Connectivity Test](04-external-ip-connectivity-test.png)
+- [05 — DNS Name Resolution Test](05-dns-name-resolution-test.png)
+- [06 — Network Route Traceroute Test](06-network-route-traceroute-test.png)
 
-## 13. Help Desk Ticket Resolution
+### Incident 1 — Network Cable Disconnection
 
-| Ticket Information | Details |
-|---|---|
-| Ticket ID | HD-004 |
-| Department | Human Resources |
-| Priority | Medium |
-| Issue Category | Network Connectivity |
-| Operating System | Windows 11 Pro |
-| Incidents Investigated | 3 |
-| Final Status | Resolved |
+- [07 — Simulated Network Cable Disconnection](07-simulated-network-cable-disconnection.png)
+- [08 — Network Adapter Media Disconnected](08-network-adapter-media-disconnected.png)
+- [09 — External Connectivity Failure](09-external-connectivity-failure.png)
+- [10 — Virtual Network Cable Reconnected](10-virtual-network-cable-reconnected.png)
+- [11 — Network IP Configuration Restored](11-network-ip-configuration-restored.png)
+- [12 — External Network Connectivity Restored](12-external-network-connectivity-restored.png)
+
+### Incident 2 — DNS Troubleshooting
+
+- [13 — Original IPv4 DNS Configuration](13-original-ipv4-dns-configuration.png)
+- [14 — Incorrect DNS Server Configuration](14-incorrect-dns-server-configuration.png)
+- [15 — Incorrect DNS Configuration Verification](15-incorrect-dns-configuration-verification.png)
+- [16 — External Connectivity During DNS Failure](16-external-connectivity-during-dns-failure.png)
+- [17 — DNS Name Resolution Failure](17-dns-name-resolution-failure.png)
+- [18 — Automatic DNS Configuration Restored](18-automatic-dns-configuration-restored.png)
+- [19 — DNS Resolver Cache Flushed](19-dns-resolver-cache-flushed.png)
+- [20 — DNS Name Resolution Restored](20-dns-name-resolution-restored.png)
+
+### Incident 3 — DHCP Troubleshooting
+
+- [21 — DHCP IP Address Released](21-dhcp-ip-address-released.png)
+- [22 — Network Configuration After DHCP Release](22-network-configuration-after-dhcp-release.png)
+- [23 — DHCP IP Address Renewed](23-dhcp-ip-address-renewed.png)
+- [24 — DHCP Network Configuration Restored](24-dhcp-network-configuration-restored.png)
+- [25 — External Connectivity After DHCP Renewal](25-external-connectivity-after-dhcp-renewal.png)
+
+### Final Functionality Verification
+
+- [26 — Final DNS Resolution Verification](26-final-dns-resolution-verification.png)
+- [27 — Final Browser Connectivity Verification](27-final-browser-connectivity-verification.png)
+
 
 ### Resolution Summary
 
