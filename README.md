@@ -47,8 +47,8 @@ This portfolio builds upon my previous technical training and hands-on lab exper
 | 01 | [Windows Performance Diagnostics & Optimization](Lab-01-Windows-Performance/README.md) | Completed |
 | 02 | [Windows User Account Management](Lab-02-Windows-User-Account-Management/README.md) | Completed |
 | 03 | [Network Troubleshooting](Lab-03-Network-Troubleshooting/README.md) | Completed |
-| 04 | [Printer Troubleshooting](Lab-04-Printer-Troubleshooting/README.md) | In Progress |
-| 05 | [Windows Server 2022 Deployment & Configuration](Lab-05-Windows-Server-2022/README.md) | Planned |
+| 04 | [Printer Troubleshooting](Lab-04-Printer-Troubleshooting/README.md) | Completed |
+| 05 | [Windows Server 2022 Deployment & Configuration](Lab-05-Windows-Server-2022/README.md) | In Progress |
 | 06 | [Active Directory Administration](Lab-06-Active-Directory-Administration/README.md) | Planned |
 | 07 | [Group Policy Management](Lab-07-Group-Policy-Management/README.md) | Planned |
 
