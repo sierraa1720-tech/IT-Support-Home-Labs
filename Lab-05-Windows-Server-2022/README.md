@@ -112,17 +112,109 @@ The `dcdiag` utility was used to verify DNS, Advertising, and Services functiona
 
 The final quiet diagnostic returned no reported errors.
 
-## Screenshot Evidence
+![08 - Windows Server Desktop](./08-windows-server-2022-desktop.png)
 
-| Filename | Description |
-|---|---|
-| 45-domain-controller-dns-health-test | DNS health diagnostic |
-| 46-nat-adapter-dns-registration | NAT DNS registration setting |
-| 47-host-only-dns-registration | Host-only DNS registration setting |
-| 48-dns-final-record-verification | Forward DNS lookup verification |
-| 49a-domain-controller-advertising | Advertising test |
-| 49b-domain-controller-services | Services test |
-| 50-domain-controller-final-diagnostics | Final DCDIAG verification |
+![09 - Hostname Verification](./09-windows-server-hostname-verification.png)
+
+## 2. Network Configuration
+
+![10 - Network Baseline](./10-windows-server-network-baseline.png)
+
+![11 - Dual Network Adapters](./11-windows-server-dual-network-adapters.png)
+
+![12 - Static IP Configuration](./12-windows-server-static-ip-configuration.png)
+
+![13 - Static IP Verification](./13-windows-server-static-ip-verification.png)
+
+## 3. Active Directory Domain Services Installation
+
+![14 - Server Role Installation Target](./14-server-role-installation-target.png)
+
+![15 - AD DS Installation](./15-active-directory-domain-services-installation.png)
+
+![15 - AD DS Role](./15-active-directory-domain-services-role.png)
+
+![16 - AD DS Promotion Notification](./16-ad-ds-promotion-notification.png)
+
+![17 - New Forest Configuration](./17-active-directory-new-forest-configuration.png)
+
+![18 - Domain Controller Options](./18-domain-controller-options.png)
+
+![19 - DNS Options](./19-active-directory-dns-options.png)
+
+![20 - NetBIOS Domain](./20-active-directory-netbios-domain.png)
+
+![21 - Database Paths](./21-active-directory-database-paths.png)
+
+![23 - Prerequisites Check](./23-active-directory-prerequisites-check.png)
+
+![24 - Administrator Authentication](./24-domain-administrator-authentication.png)
+
+![24 - First Domain Controller Sign-in](./24-domain-controller-first-sign-in.png)
+
+## 4. Active Directory User and Group Management
+
+![25 - Active Directory Users and Computers](./25-active-directory-users-and-computers.png)
+
+![26 - Helpdesk OU](./26-active-directory-helpdesk-ou.png)
+
+![27 - User Creation](./27-active-directory-user-creation.png)
+
+![28 - User Password](./28-active-directory-user-password.png)
+
+![29 - Created User](./29-active-directory-created-user.png)
+
+![30 - Disable User](./30-active-directory-disable-user.png)
+
+![31 - Enable User](./31-active-directory-enable-user.png)
+
+![32 - Password Reset](./32-active-directory-password-reset.png)
+
+![33 - Security Group](./33-active-directory-security-group.png)
+
+![34 - Group Membership](./34-active-directory-group-membership.png)
+
+## 5. DNS Configuration and Troubleshooting
+
+![36 - Active Directory DNS Resolution](./36-active-directory-dns-resolution.png)
+
+![36 - Initial DNS Test](./36-dns-resolution-initial-test.png)
+
+![37 - NAT DNS Registration Disabled](./37-nat-dns-registration-disabled.png)
+
+![39 - DNS Forward Lookup Zone](./39-dns-manager-forward-lookup-zone.png)
+
+![40 - Sierra Domain DNS Records](./40-sierra-domain-dns-records.png)
+
+![41 - NAT DNS Record Cleanup](./41-dns-nat-record-cleanup.png)
+
+![42 - DNS Resolution After Cleanup](./42-dns-resolution-after-cleanup.png)
+
+![43 - AD SRV Record Verification](./43-active-directory-srv-record-verification.png)
+
+![44 - Domain Controller Health Diagnostics](./44-domain-controller-health-diagnostics.png)
+
+## 6. Final DNS and Domain Controller Verification
+
+![45 - DNS Health Test](./45-domain-controller-dns-health-test.png)
+
+![46 - NAT Adapter DNS Registration](./46-nat-adapter-dns-registration.png)
+
+![47 - Host-Only DNS Registration](./47-host-only-dns-registration.png)
+
+![48 - Final DNS Record Verification](./48-dns-final-record-verification.png)
+
+![49a - Advertising Test](./49a-domain-controller-advertising.png)
+
+![49b - Services Test](./49b-domain-controller-services.png)
+
+![50 - Final Domain Controller Diagnostics](./50-domain-controller-final-diagnostics.png)
+
+## Lab Status
+
+Completed — all available screenshot evidence uploaded and documented.
+
+
 
 ## Summary
 
