@@ -228,16 +228,10 @@ The following screenshots document the complete Windows Server 2022 deployment, 
 
 ![50 - Final Domain Controller Diagnostics](./50-domain-controller-final-diagnostics.png)
 
-## Lab Status
-
-Completed — all available screenshot evidence uploaded and documented.
-
 
 ## Lab Status
 
-Completed — all available screenshot evidence uploaded and documented.
-
-
+Completed
 
 ## Summary
 
@@ -249,7 +243,4 @@ Verified DNS resolution, LDAP service discovery, domain controller advertising, 
 
 The final domain controller diagnostic returned no reported errors.
 
-## Lab Status
-
-Completed — screenshot evidence pending upload to GitHub.
 
