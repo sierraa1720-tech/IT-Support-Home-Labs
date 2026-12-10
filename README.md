@@ -34,7 +34,7 @@ This portfolio builds upon my previous technical training and hands-on lab exper
 | Workstation Virtual Memory | 6 GB RAM |
 | Workstation Virtual Processors | 2 |
 | Workstation Virtual Disk | 80 GB |
-| Server Operating System | Windows Server 2022 (Planned) |
+| Server Operating System | Windows Server 2022 |
 
 ## Home Lab Projects
 
@@ -48,8 +48,8 @@ This portfolio builds upon my previous technical training and hands-on lab exper
 | 02 | [Windows User Account Management](Lab-02-Windows-User-Account-Management/README.md) | Completed |
 | 03 | [Network Troubleshooting](Lab-03-Network-Troubleshooting/README.md) | Completed |
 | 04 | [Printer Troubleshooting](Lab-04-Printer-Troubleshooting/README.md) | Completed |
-| 05 | [Windows Server 2022 Deployment & Configuration](Lab-05-Windows-Server-2022/README.md) | In Progress |
-| 06 | [Active Directory Administration](Lab-06-Active-Directory-Administration/README.md) | Planned |
+| 05 | [Windows Server 2022 Deployment & Configuration](Lab-05-Windows-Server-2022/README.md) | Completed |
+| 06 | [Active Directory Administration](Lab-06-Active-Directory-Administration/README.md) | In Progress |
 | 07 | [Group Policy Management](Lab-07-Group-Policy-Management/README.md) | Planned |
 
 ## Technical Skills
