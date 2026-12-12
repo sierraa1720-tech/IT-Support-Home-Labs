@@ -216,7 +216,107 @@ The workstation was successfully organized into a dedicated Workstations organiz
 
 ## Screenshot Evidence
 
-Screenshot documentation will be added following image upload.
+### Phase 1 – Initial Network Assessment
+
+#### 01 – Workstation Before Domain Join
+![Workstation Before Domain Join](01-windows11-workstation-before-domain-join.png)
+
+#### 02 – Initial Network Configuration
+![Initial Network Configuration](02-windows11-workstation-network-configuration.png)
+
+#### 03 – Dual Network Adapter Verification
+![Dual Network Adapter Verification](03-windows11-dual-network-adapter-verification.png)
+
+#### 04 – Domain Controller Connectivity Test
+![Domain Controller Ping](04-windows11-to-domain-controller-ping.png)
+
+### Phase 2 – DNS Investigation
+
+#### 05 – Domain DNS Configuration
+![Domain DNS Configuration](05-windows11-domain-dns-configuration.png)
+
+#### 06 – Domain DNS Resolution
+![Domain DNS Resolution](06-windows11-domain-dns-resolution.png)
+
+#### 07 – Active Directory SRV Record Verification
+![SRV Record Verification](07-windows11-active-directory-srv-record-verification.png)
+
+#### 08 – Unwanted Domain Controller DNS Records
+![Unwanted DNS Records](08-domain-controller-unwanted-dns-records.png)
+
+### Phase 3 – DNS Remediation
+
+#### 09 – Domain Controller DNS Record Cleanup
+![DNS Record Cleanup](09-domain-controller-dns-record-cleanup.png)
+
+#### 10 – Original DNS Server Listening Interfaces
+![Original DNS Listening Interfaces](10-dns-server-all-listening-interfaces.png)
+
+#### 11 – Restricted DNS Server Listening Interface
+![Restricted DNS Listening Interface](11-dns-server-restricted-listening-interface.png)
+
+#### 12 – DNS Verification After Cleanup
+![DNS Verification After Cleanup](12-windows11-dns-verification-after-cleanup.png)
+
+### Phase 4 – Domain Controller Discovery Troubleshooting
+
+#### 13 – Domain Controller Discovery Failure
+![Domain Controller Discovery Failure](13-windows11-domain-controller-discovery-failure.png)
+
+#### 14 – NAT Adapter Isolation
+![NAT Adapter Disabled](14-windows11-nat-adapter-disabled.png)
+
+#### 15 – Active DNS Configuration Investigation
+![Active DNS Configuration](15-windows11-active-dns-configuration.png)
+
+#### 16 – PowerShell DNS Client Diagnostics
+![DNS Client Diagnostics](16-windows11-dns-client-configuration-diagnostics.png)
+
+### Phase 5 – Successful Troubleshooting Resolution
+
+#### 17 – PowerShell DNS Configuration and Remediation
+![PowerShell DNS Configuration](17-windows11-powershell-dns-configuration.png)
+
+#### 18 – Successful Domain Controller Discovery
+![Domain Controller Discovery Success](18-windows11-domain-controller-discovery-success.png)
+
+### Phase 6 – Windows 11 Domain Integration
+
+#### 19 – Domain Join Configuration
+![Domain Join Configuration](19-windows11-domain-join-configuration.png)
+
+#### 20 – Successful Active Directory Domain Join
+![Successful Domain Join](20-windows11-successful-domain-join.png)
+
+#### 21 – Windows 11 Domain Sign-In Screen
+![Domain Sign-In Screen](21-windows11-domain-sign-in-screen.png)
+
+### Phase 7 – Domain User Authentication
+
+#### 22 – Successful Domain Administrator Sign-In
+![Domain Administrator Sign-In](22-windows11-domain-sign-in-success.png)
+
+#### 23 – Domain Administrator Authentication Verification
+![Domain Administrator Authentication](23-windows11-domain-authentication-verification.png)
+
+#### 24 – Successful Standard Domain User Sign-In
+![Standard Domain User Sign-In](24-windows11-standard-domain-user-sign-in.png)
+
+### Phase 8 – Active Directory Workstation Management
+
+#### 25 – Domain-Joined Workstation
+![Domain-Joined Workstation](25-active-directory-domain-joined-workstation.png)
+
+#### 26 – Workstations Organizational Unit Creation
+![Workstations OU Creation](26-active-directory-workstations-ou-creation.png)
+
+#### 27 – Workstation Organizational Unit Assignment
+![Workstation OU Assignment](27-active-directory-workstation-ou-assignment.png)
+
+### Phase 9 – Final Authentication and Resolution Verification
+
+#### 28 – Final Domain Authentication Verification
+![Final Domain Authentication Verification](28-windows11-final-domain-authentication-verification.png)
 
 ## Disclaimer
 
