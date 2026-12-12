@@ -49,8 +49,8 @@ This portfolio builds upon my previous technical training and hands-on lab exper
 | 03 | [Network Troubleshooting](Lab-03-Network-Troubleshooting/README.md) | Completed |
 | 04 | [Printer Troubleshooting](Lab-04-Printer-Troubleshooting/README.md) | Completed |
 | 05 | [Windows Server 2022 Deployment & Configuration](Lab-05-Windows-Server-2022/README.md) | Completed |
-| 06 | [Active Directory Administration](Lab-06-Active-Directory-Administration/README.md) | In Progress |
-| 07 | [Group Policy Management](Lab-07-Group-Policy-Management/README.md) | Planned |
+| 06 | [Active Directory Administration](Lab-06-Active-Directory-Administration/README.md) | Completed |
+| 07 | [Group Policy Management](Lab-07-Group-Policy-Management/README.md) | In Progress |
 
 ## Technical Skills
 
