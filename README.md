@@ -21,7 +21,6 @@ The portfolio demonstrates my ability to investigate technical issues, implement
 - Google IT Support coursework.
 - AI IT Support training.
 - Hands-on experience through technical training and independent home lab projects.
-- Currently employed through TEKsystems in a customer support role.
 
 ## Home Lab Projects
 
@@ -50,6 +49,18 @@ The portfolio demonstrates my ability to investigate technical issues, implement
 
 ## Home Lab Environment
 
+### Virtual Machine Infrastructure
+
+The home lab consists of two interconnected virtual machines deployed using Oracle VirtualBox.
+
+| Virtual Machine | Operating System | Hostname | Purpose |
+|---|---|---|---|
+| Windows 11 Help Desk Lab | Windows 11 Pro | WIN11HELPDESK | End-user support, workstation administration, troubleshooting, and Group Policy testing |
+| Windows Server 2022 | Windows Server 2022 | SRV-DC01 | Domain controller, Active Directory, DNS, and centralized Group Policy administration |
+
+Both virtual machines communicate through a virtual network within the sierra.local Active Directory domain environment.
+
+This infrastructure simulates an enterprise client-server environment, providing hands-on experience with centralized administration, domain authentication, workstation management, and technical troubleshooting.
 ### Physical Host
 
 | Component | Configuration |
